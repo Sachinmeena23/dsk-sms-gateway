@@ -22,7 +22,7 @@ The phone does not retry a claimed SMS automatically after uncertain outcomes. I
 
 ## Local development and deployment
 
-Prerequisites: Node.js 20+, npm, Java 17, Android SDK (for local APK builds), a Cloudflare account with Workers/D1/Access, a custom hostname, and an Android phone with a provisioned SIM.
+Prerequisites: Node.js 22.19+, npm, Java 17, Android SDK (for local APK builds), a Cloudflare account with Workers/D1/Access, a custom hostname, and an Android phone with a provisioned SIM.
 
 1. Install web/Worker dependencies and configure D1:
 
