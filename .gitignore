@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+local.properties
+.DS_Store

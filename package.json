@@ -1,0 +1,29 @@
+{
+  "name": "dsk-sms-gateway",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -p tsconfig.app.json --noEmit && vite build",
+    "test": "vitest run",
+    "worker:dev": "wrangler dev",
+    "worker:deploy": "wrangler deploy",
+    "db:local": "wrangler d1 migrations apply dsk-sms-gateway --local",
+    "db:remote": "wrangler d1 migrations apply dsk-sms-gateway --remote",
+    "typecheck:worker": "tsc --noEmit -p worker/tsconfig.json"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

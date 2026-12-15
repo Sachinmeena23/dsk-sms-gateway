@@ -1,0 +1,24 @@
+name = "dsk-sms-gateway"
+main = "worker/src/index.ts"
+compatibility_date = "2025-01-09"
+workers_dev = false
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dsk-sms-gateway"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+ACCESS_TEAM_DOMAIN = "https://REPLACE_WITH_ACCOUNT.cloudflareaccess.com"
+ACCESS_AUD = "REPLACE_WITH_CLOUDFLARE_ACCESS_APPLICATION_AUD"
+MAX_MESSAGE_LENGTH = "480"
+PER_APP_DAILY_LIMIT = "20"
+GLOBAL_DAILY_LIMIT = "50"
+RATE_LIMIT_PER_MINUTE = "5"
+ALLOWED_ORIGINS = "https://gateway.example.com"
